@@ -1,0 +1,34 @@
+{
+  "learn": {
+    "Linear Algebra": {
+      "Vector Spaces": {
+        "youtube": [
+          "Test Video Link",
+          "Test Vido Link"
+        ],
+        "web": [
+          "Test Web link"
+        ]
+      },
+      "Basis & Dimension": {
+        "youtube": [],
+        "web": []
+      }
+    },
+    "Real Analysis": {
+      "Set Theory": {},
+      "Functions": {}
+    }
+  },
+
+  "books": {
+    "Linear Algebra": [
+      "Axler – Linear Algebra Done Right",
+      "Hoffman & Kunze"
+    ],
+    "Real Analysis": [
+      "Rudin – Principles of Mathematical Analysis",
+      "Bartle & Sherbert"
+    ]
+  }
+}
